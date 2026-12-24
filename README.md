@@ -2,6 +2,8 @@
 
 Configurações e scripts do meu notebook com **Arch Linux + KDE Plasma** (Intel UHD + NVIDIA RTX 3050, gráficos híbridos).
 
+O Arch foi instalado **na mão**, sem instalador automático. O passo a passo está em **[sistema/INSTALACAO.md](sistema/INSTALACAO.md)**.
+
 ## O que tem aqui
 
 | Pasta | Conteúdo |
@@ -11,6 +13,7 @@ Configurações e scripts do meu notebook com **Arch Linux + KDE Plasma** (Intel
 | `systemd/user/` | Timer do systemd que roda o aviso de bateria a cada minuto, e um serviço que impede o notebook de suspender (`systemd-inhibit`). |
 | `dolphin-emu/` | Perfis de controle do emulador Dolphin para *Zelda: Skyward Sword* (Wii), explicados abaixo. |
 | `applications/dolphin-emu.desktop` | Atalho do Dolphin que abre o emulador na GPU NVIDIA. Na Intel, o jogo travava a GPU (`i915 GPU hang`). |
+| `sistema/` | Guia da instalação manual e configurações do sistema (`/etc`): GRUB, mkinitcpio, pacman, idioma e teclado ABNT2, animação de boot (Plymouth) e tela de login (SDDM). |
 | `pacotes/` | Lista dos pacotes instalados: `oficiais.txt` (pacman) e `aur.txt` (AUR, via `yay`). |
 
 ## Instalação

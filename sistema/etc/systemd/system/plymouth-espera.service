@@ -1,0 +1,12 @@
+[Unit]
+Description=Segura a animacao do boot ate apertar uma tecla
+After=plymouth-start.service
+Before=plymouth-quit.service plymouth-quit-wait.service display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bash -c 'timeout 20 plymouth watch-keystroke || true'
+TimeoutStartSec=30
+
+[Install]
+WantedBy=multi-user.target
