@@ -1,0 +1,11 @@
+cbonsai
+cloudflare-warp-bin
+colord-kde
+google-chrome
+kgamma
+kwin-x11
+pipes.sh
+sddm-astronaut-theme
+tty-clock
+wacomtablet
+yay

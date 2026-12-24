@@ -1,0 +1,7 @@
+[Unit]
+Description=Aviso de bateria em 90%
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/aviso-bateria.sh
+
