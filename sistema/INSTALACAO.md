@@ -1,6 +1,6 @@
 # Como instalei este Arch Linux
 
-Instalação **manual**, sem `archinstall`: particionamento, `pacstrap`, `chroot` e configuração na mão. Os passos abaixo seguem a ordem real, reconstruída a partir do `/var/log/pacman.log` da máquina (instalação em 9/9/2026). Os arquivos de configuração citados estão em [`etc/`](etc/).
+Instalação **manual**, sem `archinstall`: particionamento, `pacstrap`, `chroot` e configuração na mão. Os passos abaixo seguem a ordem, reconstruída a partir do `/var/log/pacman.log` da máquina (instalação em 9/9/2026). Os arquivos de configuração citados estão em [`etc/`](etc/).
 
 **Máquina:** notebook com SSD NVMe de 512 GB, Intel UHD + NVIDIA RTX 3050 (gráficos híbridos), UEFI.
 
