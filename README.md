@@ -16,7 +16,7 @@ Configurações e scripts do meu notebook com **Arch Linux + KDE Plasma** (Intel
 ## Instalação
 
 ```bash
-git clone https://github.com/<usuario>/dotfiles.git ~/dotfiles
+git clone https://github.com/Girardi52/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./install.sh
 systemctl --user enable --now aviso-bateria.timer
